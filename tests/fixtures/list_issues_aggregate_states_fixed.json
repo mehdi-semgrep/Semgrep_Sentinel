@@ -1,0 +1,1575 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/issues",
+  "method": "POST",
+  "request": {
+    "deploymentId": "2",
+    "issueTypes": [
+      "ISSUE_TYPE_SAST"
+    ],
+    "filter": {
+      "onPrimaryBranch": true,
+      "aggregateIssueStates": [
+        "AGGREGATE_ISSUE_STATE_FIXED"
+      ]
+    },
+    "limit": 10
+  },
+  "status_code": 200,
+  "elapsed_ms": 987.5,
+  "response": {
+    "issues": [
+      {
+        "issue": {
+          "id": "676452733",
+          "createdAt": "2026-01-15T03:45:27.117161Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "46da9bdbb9fa4a751f486d9eb4eccd9d",
+          "matchBasedId": "46ea543256de251247fb7b0dbbf1b5cc9d8bb1b7cd73e13c5cb6035bdfc252962e1b810405b4bdfc298f8e20a0f3b497c8eb88f8e4259bdfad97ab7882564ca8_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351514",
+            "path": "packages/next/src/lib/load-custom-routes.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/lib/load-custom-routes.ts#L366",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/lib/load-custom-routes.ts",
+          "line": 366,
+          "endLine": 366,
+          "column": 34,
+          "endColumn": 69,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `routes` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409785",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452711",
+          "createdAt": "2026-01-15T03:45:27.116798Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "34fcbb82d7e5360560e91a8487bd9fd3",
+          "matchBasedId": "23127228b411c6860bdfde58e45ac42457e713845bbcdc57203a076db4b81bc53a87745c50f630febb0ef1abcdc67b0cc6db9c71f4792f41b7a101661a5fb751_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351516",
+            "path": "packages/next/src/server/config.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/config.ts#L1914",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/config.ts",
+          "line": 1914,
+          "endLine": 1914,
+          "column": 12,
+          "endColumn": 45,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `dir` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409687",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452709",
+          "createdAt": "2026-01-15T03:45:27.116765Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "6ad79bc6b37fe5efcb557c9edea3c9d1",
+          "matchBasedId": "9e503970f3bdd22b8645dee3c95cdb627d35aad84cb1f63c6dd6827d82ea217d186ea84bc052fef8f7a94dc6f16a96bbd6f724b06eb512545ca8c45634575688_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351516",
+            "path": "packages/next/src/server/config.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/config.ts#L1914",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/config.ts",
+          "line": 1914,
+          "endLine": 1914,
+          "column": 12,
+          "endColumn": 45,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `phase` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95410045",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452686",
+          "createdAt": "2026-01-15T03:45:27.116385Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "45d566e126acc0fd30dd1ad3e87ff7eb",
+          "matchBasedId": "78d8a5ecf83a2c273e25a5f5e429e2e2797b052bd61f910b3c8053318c62eb21be191497eae258901f8d390232d035da4f4b0f5fb0f639c10d711a4d11b8d005_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351517",
+            "path": "packages/next/src/server/web/adapter.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/web/adapter.ts#L388",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/web/adapter.ts",
+          "line": 388,
+          "endLine": 388,
+          "column": 23,
+          "endColumn": 41,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `origin` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409947",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452510",
+          "createdAt": "2026-01-15T03:45:27.113445Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "137a48b4ff4a1447bbcdc253be59bca5",
+          "matchBasedId": "c8fb1f4d8458c83ee65770200351cdbd856d0a722f76c54fd8326ba8fbf4fb6e007446e5e2a4f7b5b5ce1dd4aad89b6ef2960e4f95419d5d4c73e5f54a4d0a69_0",
+          "ruleId": "9331",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351515",
+            "path": "packages/next/src/lib/eslint/runLintCheck.ts",
+            "tags": "developer scripts",
+            "sensitivity": "SENSITIVITY_LOW_SENSITIVITY"
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/lib/eslint/runLintCheck.ts#L448",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/lib/eslint/runLintCheck.ts",
+          "line": 448,
+          "endLine": 448,
+          "column": 36,
+          "endColumn": 43,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability,  where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first.",
+          "rulePath": "javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Path_Traversal"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "8GUjrq",
+          "ruleCweNames": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "ruleOwaspNames": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95410162",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452509",
+          "createdAt": "2026-01-15T03:45:27.113429Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "52247d0d34a8a3e32fce55bc77dcd65d",
+          "matchBasedId": "999642774f0756d7a062c34b5b1ef2da4bd52096aa41c90288f94fb6aaa3587b54e7286130e4f8ad732c3d7debe89d0530901d4132dd65d0d6fdf6c128cf9f26_0",
+          "ruleId": "9331",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-06-04T01:45:43.443692Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3351515",
+            "path": "packages/next/src/lib/eslint/runLintCheck.ts",
+            "tags": "developer scripts",
+            "sensitivity": "SENSITIVITY_LOW_SENSITIVITY"
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/lib/eslint/runLintCheck.ts#L448",
+          "lastSeenScan": {
+            "id": "176072153",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.164.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/176072153.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "5fc96e6e-16b8-4705-8b47-75a19abbbadc",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "75922452",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/lib/eslint/runLintCheck.ts",
+          "line": 448,
+          "endLine": 448,
+          "column": 45,
+          "endColumn": 48,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "Detected possible user input going into a `path.join` or `path.resolve` function. This could possibly lead to a path traversal vulnerability,  where the attacker can access arbitrary files stored in the file system. Instead, be sure to sanitize or validate user input first.",
+          "rulePath": "javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Path_Traversal"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "8GUjrq",
+          "ruleCweNames": [
+            "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+          ],
+          "ruleOwaspNames": [
+            "A05:2017 - Broken Access Control",
+            "A01:2021 - Broken Access Control",
+            "A01:2025 - Broken Access Control"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95410035",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452798",
+          "createdAt": "2026-01-15T03:45:27.118234Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "09f7613356c7e8725698ea7c28842ac5",
+          "matchBasedId": "52a58cbb7099dd0a2db0912f4ed232e02d77b6b58daf17db462ded379cf3eb609aa50a9fe4bf7e9abe6909d6b48bd37261eaa43bc0b723718deebe473089b6ca_1",
+          "ruleId": "12818",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-05-28T01:46:18.161434Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3091082",
+            "path": "packages/next/src/server/route-modules/route-module.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L776",
+          "lastSeenScan": {
+            "id": "173002874",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.163.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/173002874.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "3d9f85d4-1b38-4d80-9d77-0f786dc6ec31",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "73648065",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/route-modules/route-module.ts",
+          "line": 776,
+          "endLine": 776,
+          "column": 22,
+          "endColumn": 52,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "Depending on the context, user control data in `Object.assign` can cause web response to include data that it should not have or can lead to a mass assignment vulnerability.",
+          "rulePath": "javascript.express.security.express-data-exfiltration.express-data-exfiltration",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.express.security.express-data-exfiltration.express-data-exfiltration",
+          "ruleReferences": [
+            "https://en.wikipedia.org/wiki/Mass_assignment_vulnerability",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "ReUo60",
+          "ruleCweNames": [
+            "CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes"
+          ],
+          "ruleOwaspNames": [
+            "A08:2021 - Software and Data Integrity Failures",
+            "A08:2025 - Software or Data Integrity Failures"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409823",
+          "sastAttributes": {},
+          "subcategories": [
+            "audit"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452689",
+          "createdAt": "2026-01-15T03:45:27.116435Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "cc8daf58d2d0edd8f284efa58e36c204",
+          "matchBasedId": "1b980988ca49999b776b9438be5a280002d56cd436ed21218b1a42fe11aeb231ec66567cd80361d62fcb073d30f84143b8c15089edaf041658984b9fea0c3f05_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-05-28T01:46:18.161434Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3091082",
+            "path": "packages/next/src/server/route-modules/route-module.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L369",
+          "lastSeenScan": {
+            "id": "173002874",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.163.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/173002874.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "3d9f85d4-1b38-4d80-9d77-0f786dc6ec31",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "73648065",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/route-modules/route-module.ts",
+          "line": 369,
+          "endLine": 369,
+          "column": 29,
+          "endColumn": 54,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `projectDir` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409667",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452688",
+          "createdAt": "2026-01-15T03:45:27.116419Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "6e59f9003d0b862394d20d0ac7b7433d",
+          "matchBasedId": "5131d1fe7a1f97f20c8eba92cb30eebcc639942d08deb8c2120e6c50e82dded61d891b6fae6cb3f68547e907d9458efd17d01b6e7ae99d7308113e09bd20c2ee_1",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-05-28T01:46:18.161434Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3091082",
+            "path": "packages/next/src/server/route-modules/route-module.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L369",
+          "lastSeenScan": {
+            "id": "173002874",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.163.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/173002874.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "3d9f85d4-1b38-4d80-9d77-0f786dc6ec31",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "73648065",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/server/route-modules/route-module.ts",
+          "line": 369,
+          "endLine": 369,
+          "column": 29,
+          "endColumn": 54,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `rewrite` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "global-policy",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409814",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      },
+      {
+        "issue": {
+          "id": "676452669",
+          "createdAt": "2026-01-15T03:45:27.116104Z",
+          "ref": "refs/heads/canary",
+          "syntacticId": "e9063ce84cfde516eb282a078bd61870",
+          "matchBasedId": "7f2b4a7748e91341bf204151323f85ebb60767f383749074006d7af00684a2aecca55014ea3abfa0b645c814a280cf42c6bc9d2b85d443511b4807e86642032b_0",
+          "ruleId": "12685",
+          "status": "ISSUE_STATUS_FIXED",
+          "repository": {
+            "name": "sandgrep/next.js",
+            "id": "3985666",
+            "type": "SCM_TYPE_GITHUB"
+          },
+          "firstSeenScan": {
+            "id": "124361454",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.147.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "39888385",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+          "relevantSince": "2026-05-21T01:47:16.276445Z",
+          "aggregateState": "AGGREGATE_ISSUE_STATE_FIXED",
+          "isBlocking": false,
+          "aiTags": {
+            "id": "3195440",
+            "path": "packages/next/src/shared/lib/router/utils/route-regex.ts",
+            "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+            "tags": ""
+          },
+          "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/shared/lib/router/utils/route-regex.ts#L157",
+          "lastSeenScan": {
+            "id": "170155734",
+            "meta": {
+              "pull_request_id": null,
+              "branch": "canary",
+              "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+              "dry_run": false,
+              "repo_url": "https://github.com/sandgrep/next.js",
+              "commit_timestamp": "2025-09-19T16:09:32",
+              "commit_author_image_url": null,
+              "cli_version": "1.162.0",
+              "renamed_paths": [],
+              "repository": "sandgrep/next.js",
+              "ci_job_url": null,
+              "app_block_override": [
+                null,
+                null
+              ],
+              "commit_author_email": "<redacted-email>",
+              "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+              "on": "unknown",
+              "automations_s3_key": "automations/default/2/170155734.json",
+              "pull_request_author_image_url": null,
+              "commit_author_name": "Niklas Mischkulnig",
+              "commit_author_username": null,
+              "scan_environment": "semgrep-managed-scan",
+              "requested_products": [],
+              "ecosystems": [],
+              "unique_id": "6f2fb54d-eaed-4a51-ba02-76ffd4bf30d4",
+              "is_sca_scan": false,
+              "is_full_scan": true,
+              "is_secrets_scan": "<redacted>",
+              "is_code_scan": false,
+              "project_id": "3985666",
+              "pull_request_author_username": null,
+              "sms_scan_id": "71530980",
+              "repo_display_name": "sandgrep/next.js",
+              "pull_request_title": null,
+              "packages": []
+            }
+          },
+          "filePath": "packages/next/src/shared/lib/router/utils/route-regex.ts",
+          "line": 157,
+          "endLine": 157,
+          "column": 9,
+          "endColumn": 30,
+          "severity": "SEVERITY_MEDIUM",
+          "message": "RegExp() called with a `normalizedRoute` function argument, this might allow an attacker to cause a Regular Expression Denial-of-Service (ReDoS) within your application as RegExP blocks the main thread. For this reason, it is recommended to use hardcoded regexes instead. If your regex is run on user-controlled input, consider performing input validation or use a regex checking/sanitization library such as https://www.npmjs.com/package/recheck to verify that the regex does not appear vulnerable to ReDoS.",
+          "rulePath": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "confidence": "CONFIDENCE_LOW",
+          "ruleUrl": "https://semgrep.dev/r/javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+          "ruleReferences": [
+            "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+          ],
+          "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+          "ruleHashId": "zdU1gD",
+          "ruleCweNames": [
+            "CWE-1333: Inefficient Regular Expression Complexity"
+          ],
+          "ruleOwaspNames": [
+            "A05:2021 - Security Misconfiguration",
+            "A06:2017 - Security Misconfiguration",
+            "A02:2025 - Security Misconfiguration"
+          ],
+          "ruleset": "default",
+          "policySlug": "rule-board-audit",
+          "category": "security",
+          "issueType": "ISSUE_TYPE_SAST",
+          "issueParentId": "95409964",
+          "sastAttributes": {},
+          "subcategories": [
+            "vuln"
+          ],
+          "activityHistory": [],
+          "relatedIssues": [],
+          "ruleSupersededBy": [],
+          "ticketAttempts": [],
+          "codeowners": [],
+          "codeSnippets": [],
+          "aiExploitConditions": []
+        },
+        "allRefs": [
+          "refs/heads/canary"
+        ],
+        "reviewCount": "0",
+        "triageCount": "0",
+        "aiSilencedCount": "0",
+        "allReviewThreadIds": [],
+        "allReviewComments": []
+      }
+    ],
+    "cursor": "gAAAAABqKqhLFKrPv2D7Qww_tPqy3jEQcjk_gDO9S3hgL11B5-byrHUKDo57qKe1MBgzT3gUrk6Ho8fRsjYLN89iAM0XewsF7CzMKsYXxvOG5PO_lztki3d-GvoB75DBf7LycKfqAAmCpTLyvEh0p2RoZ1NruClyPqkf825vryqV7bINa9Me1gqVISNIgGHtewYO3pmUYUmHLpscdX2XBNBv1LHyikJY59p5wHXvWGhJUH3b2CoGNIqwaqPXrsRM25ujerGPhXkTkZPDRbUPgmSR8OeHUBN925SD6aKWtvRk_PVG4rvxTsfSCVm-33mYaRK9P_c52VvR"
+  }
+}

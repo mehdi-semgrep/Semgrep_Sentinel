@@ -1,0 +1,23 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/issue_counts",
+  "method": "POST",
+  "request": {
+    "deploymentId": "2"
+  },
+  "status_code": 200,
+  "elapsed_ms": 684.3,
+  "response": {
+    "open": "21908",
+    "ignored": "84",
+    "ignoredFalsePositive": "56",
+    "ignoredAcceptableRisk": "3",
+    "ignoredNoTriageReason": "25",
+    "closed": "2182",
+    "reviewing": "16",
+    "fixing": "7",
+    "provisionallyIgnored": "798",
+    "ignoredNoTime": "0",
+    "ignoredDuplicate": "0"
+  }
+}

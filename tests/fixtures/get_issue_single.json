@@ -1,0 +1,346 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/issues/v2/676452799",
+  "method": "GET",
+  "request": null,
+  "status_code": 200,
+  "elapsed_ms": 1733.1,
+  "response": {
+    "id": "676452799",
+    "createdAt": "2026-01-15T03:45:27.118250Z",
+    "ref": "refs/heads/canary",
+    "syntacticId": "5c98ff7bf40f72e9942e83a639b59914",
+    "matchBasedId": "52a58cbb7099dd0a2db0912f4ed232e02d77b6b58daf17db462ded379cf3eb609aa50a9fe4bf7e9abe6909d6b48bd37261eaa43bc0b723718deebe473089b6ca_0",
+    "ruleId": "12818",
+    "status": "ISSUE_STATUS_UNRESOLVED",
+    "repository": {
+      "name": "sandgrep/next.js",
+      "id": "3985666",
+      "type": "SCM_TYPE_GITHUB",
+      "primaryRef": {
+        "id": "201603815",
+        "ref": "refs/heads/canary"
+      }
+    },
+    "firstSeenScan": {
+      "id": "124361454",
+      "meta": {
+        "on": "unknown",
+        "commit_author_username": null,
+        "pull_request_author_username": null,
+        "repo_url": "https://github.com/sandgrep/next.js",
+        "pull_request_title": null,
+        "branch": "canary",
+        "packages": [],
+        "commit_timestamp": "2025-09-19T16:09:32",
+        "commit_author_email": "<redacted-email>",
+        "renamed_paths": [],
+        "is_sca_scan": false,
+        "pull_request_id": null,
+        "unique_id": "be844ba7-2103-453f-957d-a28a71763ac0",
+        "is_code_scan": false,
+        "is_secrets_scan": "<redacted>",
+        "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+        "dry_run": false,
+        "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+        "ci_job_url": null,
+        "is_full_scan": true,
+        "app_block_override": [
+          null,
+          null
+        ],
+        "scan_environment": "semgrep-managed-scan",
+        "pull_request_author_image_url": null,
+        "commit_author_name": "Niklas Mischkulnig",
+        "repo_display_name": "sandgrep/next.js",
+        "sms_scan_id": "39888385",
+        "requested_products": [],
+        "ecosystems": [],
+        "repository": "sandgrep/next.js",
+        "project_id": "3985666",
+        "cli_version": "1.147.0",
+        "commit_author_image_url": null
+      }
+    },
+    "triageState": "FINDING_TRIAGE_STATE_UNTRIAGED",
+    "relevantSince": "2026-06-11T01:46:19.433002Z",
+    "aggregateState": "AGGREGATE_ISSUE_STATE_OPEN",
+    "isBlocking": false,
+    "aiTags": {
+      "id": "3091082",
+      "path": "packages/next/src/server/route-modules/route-module.ts",
+      "sensitivity": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+      "tags": ""
+    },
+    "lineOfCodeUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L643",
+    "codeSnippet": "import type { IncomingMessage, ServerResponse } from 'node:http'\nimport type {\n \u2026<truncated 31402 chars>",
+    "dataflowTrace": {
+      "taintSource": [
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "622",
+            "col": "30",
+            "offset": "21465"
+          },
+          "end": {
+            "line": "622",
+            "col": "41",
+            "offset": "21476"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L622"
+        }
+      ],
+      "intermediateVars": [
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "620",
+            "col": "11",
+            "offset": "21380"
+          },
+          "end": {
+            "line": "620",
+            "col": "23",
+            "offset": "21392"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L620"
+        },
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "627",
+            "col": "39",
+            "offset": "21610"
+          },
+          "end": {
+            "line": "627",
+            "col": "41",
+            "offset": "21612"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L627"
+        },
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "627",
+            "col": "11",
+            "offset": "21582"
+          },
+          "end": {
+            "line": "627",
+            "col": "24",
+            "offset": "21595"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L627"
+        },
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "632",
+            "col": "28",
+            "offset": "21835"
+          },
+          "end": {
+            "line": "632",
+            "col": "29",
+            "offset": "21836"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L632"
+        },
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "632",
+            "col": "7",
+            "offset": "21814"
+          },
+          "end": {
+            "line": "632",
+            "col": "16",
+            "offset": "21823"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L632"
+        },
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "639",
+            "col": "11",
+            "offset": "22134"
+          },
+          "end": {
+            "line": "639",
+            "col": "26",
+            "offset": "22149"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L639"
+        }
+      ],
+      "taintSink": [
+        {
+          "path": "packages/next/src/server/route-modules/route-module.ts",
+          "start": {
+            "line": "643",
+            "col": "5",
+            "offset": "22286"
+          },
+          "end": {
+            "line": "643",
+            "col": "58",
+            "offset": "22339"
+          },
+          "locationUrl": "https://github.com/sandgrep/next.js/blob/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0/packages/next/src/server/route-modules/route-module.ts#L643"
+        }
+      ]
+    },
+    "commitUrl": "https://github.com/sandgrep/next.js/commit/0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+    "activityHistory": [
+      {
+        "date": "2026-01-15T03:45:34.381430Z",
+        "title": "opened",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-01-29T02:02:22.680724Z",
+        "title": "removed",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-02-05T03:58:21.131456Z",
+        "title": "reopened",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-05-14T02:29:10.239297Z",
+        "title": "fixed",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-05-14T02:30:20.048545Z",
+        "title": "Did not find any risk markers in this file",
+        "triageReason": "SENSITIVITY_NEUTRAL_SENSITIVITY",
+        "note": "undetermined file risk",
+        "actor": "Semgrep",
+        "historyType": "HISTORY_TYPE_AI_TAG"
+      },
+      {
+        "date": "2026-05-21T01:47:16.270216Z",
+        "title": "reopened",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-06-04T01:45:39.830666Z",
+        "title": "fixed",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-06-11T01:46:19.429767Z",
+        "title": "reopened",
+        "historyType": "HISTORY_TYPE_STATUS",
+        "note": ""
+      },
+      {
+        "date": "2026-06-11T01:46:22.706859Z",
+        "title": "Analysis started",
+        "note": "Generating triage recommendations, component tags, and a suggested fix",
+        "historyType": "HISTORY_TYPE_ANALYSIS_STARTED"
+      }
+    ],
+    "remediation": {
+      "issueId": "676452799",
+      "matchBasedId": "52a58cbb7099dd0a2db0912f4ed232e02d77b6b58daf17db462ded379cf3eb609aa50a9fe4bf7e9abe6909d6b48bd37261eaa43bc0b723718deebe473089b6ca_0"
+    },
+    "lastSeenScan": {
+      "id": "179207747",
+      "meta": {
+        "on": "unknown",
+        "commit_author_username": null,
+        "pull_request_author_username": null,
+        "repo_url": "https://github.com/sandgrep/next.js",
+        "pull_request_title": null,
+        "branch": "canary",
+        "packages": [],
+        "commit_timestamp": "2025-09-19T16:09:32",
+        "commit_author_email": "<redacted-email>",
+        "renamed_paths": [],
+        "automations_s3_key": "automations/default/2/179207747.json",
+        "is_sca_scan": false,
+        "pull_request_id": null,
+        "unique_id": "1eb5c127-b2b5-4589-8a40-eeb521df6a05",
+        "is_code_scan": false,
+        "is_secrets_scan": "<redacted>",
+        "commit_title": "Turbopack: use depth as priority for merged module info (#83909)\n\nmodule_count: 63896\n\nvisit_count of the `traverse_edges_fixed_point_with_priority`:\n- before: 277.620\n- with +depth: 1.250.882\n- with -depth (this PR): 184.697",
+        "dry_run": false,
+        "commit": "0a81c72a87b6dd8e675f4019e4bfe0b3b62e70a0",
+        "ci_job_url": null,
+        "is_full_scan": true,
+        "app_block_override": [
+          null,
+          null
+        ],
+        "scan_environment": "semgrep-managed-scan",
+        "pull_request_author_image_url": null,
+        "commit_author_name": "Niklas Mischkulnig",
+        "repo_display_name": "sandgrep/next.js",
+        "sms_scan_id": "78238990",
+        "requested_products": [],
+        "ecosystems": [],
+        "repository": "sandgrep/next.js",
+        "project_id": "3985666",
+        "cli_version": "1.165.0",
+        "commit_author_image_url": null
+      }
+    },
+    "filePath": "packages/next/src/server/route-modules/route-module.ts",
+    "line": 643,
+    "endLine": 643,
+    "column": 5,
+    "endColumn": 58,
+    "severity": "SEVERITY_MEDIUM",
+    "message": "Depending on the context, user control data in `Object.assign` can cause web response to include data that it should not have or can lead to a mass assignment vulnerability.",
+    "rulePath": "javascript.express.security.express-data-exfiltration.express-data-exfiltration",
+    "confidence": "CONFIDENCE_LOW",
+    "ruleUrl": "https://semgrep.dev/r/javascript.express.security.express-data-exfiltration.express-data-exfiltration",
+    "ruleReferences": [
+      "https://en.wikipedia.org/wiki/Mass_assignment_vulnerability",
+      "https://cheatsheetseries.owasp.org/cheatsheets/Mass_Assignment_Cheat_Sheet.html"
+    ],
+    "ruleOrigin": "RULE_ORIGIN_COMMUNITY",
+    "ruleHashId": "ReUo60",
+    "ruleCweNames": [
+      "CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes"
+    ],
+    "ruleOwaspNames": [
+      "A08:2021 - Software and Data Integrity Failures",
+      "A08:2025 - Software or Data Integrity Failures"
+    ],
+    "ruleset": "default",
+    "policySlug": "global-policy",
+    "category": "security",
+    "issueType": "ISSUE_TYPE_SAST",
+    "issueParentId": "95409822",
+    "sastAttributes": {},
+    "subcategories": [
+      "audit"
+    ],
+    "refUrl": "https://github.com/sandgrep/next.js/tree/canary",
+    "codeSnippets": [
+      {
+        "path": "packages/next/src/server/route-modules/route-module.ts",
+        "content": "import type { IncomingMessage, ServerResponse } from 'node:http'\nimport type {\n \u2026<truncated 31402 chars>"
+      }
+    ],
+    "relatedIssues": [],
+    "ruleSupersededBy": [],
+    "ticketAttempts": [],
+    "codeowners": [],
+    "aiExploitConditions": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/issues/export",
+  "method": "POST",
+  "request": {
+    "deploymentId": "2",
+    "issueTypes": [
+      "ISSUE_TYPE_SAST"
+    ],
+    "filter": {
+      "onPrimaryBranch": true,
+      "severities": [
+        "SEVERITY_CRITICAL"
+      ]
+    }
+  },
+  "status_code": 202,
+  "elapsed_ms": 725.2,
+  "response": {
+    "task_token_jwt": "<redacted>"
+  }
+}

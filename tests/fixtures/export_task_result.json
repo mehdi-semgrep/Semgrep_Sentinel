@@ -1,0 +1,14 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/api/tasks/v2/{jwt}",
+  "method": "GET",
+  "request": null,
+  "status_code": 200,
+  "elapsed_ms": 889.8,
+  "response": {
+    "taskResult": {
+      "status": "TASK_STATUS_COMPLETED",
+      "resultString": "https://csv-export-output-prod.s3.amazonaws.com/csv_exports/default/2/Code/Semgrep_Code_Findings_2026_06_11.csv?<redacted-presigned-query>"
+    }
+  }
+}

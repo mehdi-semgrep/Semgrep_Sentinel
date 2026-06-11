@@ -1,0 +1,39 @@
+[project]
+name = "semgrep-sentinel-sync"
+version = "0.1.0"
+description = "One-directional sync of Semgrep AppSec Platform finding state into Microsoft Sentinel."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+# Org policy (Semgrep supply-chain security): add a cooldown on newly-published packages.
+# Do not remove. See the org-wide Claude Code policy.
+[tool.uv]
+exclude-newer = "1 week"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# src-layout: the importable package is `core` (src/core/). function_app is added later.
+packages = ["src/core"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Lets `pytest` find the `core` package without an editable install.
+pythonpath = ["src"]

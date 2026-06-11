@@ -1,0 +1,14 @@
+# Secrets — never commit (org policy)
+.env
+*.local.settings.json
+local.settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/

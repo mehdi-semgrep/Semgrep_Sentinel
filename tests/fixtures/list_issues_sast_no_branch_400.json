@@ -1,0 +1,17 @@
+{
+  "_note": "Recorded from the sandgrep demo org by scripts/verify_api.py. Scrubbed: secret-keyed values redacted, code snippets truncated.",
+  "endpoint": "/issues",
+  "method": "POST",
+  "request": {
+    "deploymentId": "2",
+    "issueTypes": [
+      "ISSUE_TYPE_SAST"
+    ],
+    "limit": 1
+  },
+  "status_code": 400,
+  "elapsed_ms": 658.7,
+  "response": {
+    "error": "The request requires a branch filter to return accurate, deduplicated results. Please specify a branch filter."
+  }
+}
